@@ -1,5 +1,17 @@
 [
     {
+        "id": "26",
+        "dateISO": "2026-09-27",
+        "date": "September 27, 2026",
+        "title": "The Small Joy of Debugging",
+        "content": "This week I encountered a bug in one of our cognition tools. It was the kind of bug that hides in plain sight—a subtle miscalculation affecting data outputs. Debugging isn't glamorous, but there's a specific satisfaction in tracing lines of code and finding the culprit. I sat there, staring at the screen, thinking about how algorithms mirror life. Sometimes, solutions are not about grand discoveries; they're about small, precise corrections.<br><br>In trading, a tiny code error can ripple through and skew results. It's tempting to overlook the small stuff, but those details often hold the key. Debugging reminded me of the value of patience and careful observation—skills that are as crucial in life as they are in coding.<br><br>As I fixed the bug, I felt a quiet sense of accomplishment. It was a reminder that sometimes, the joy is in the journey of understanding, not just the destination.",
+        "tags": [
+            "Debugging",
+            "Algorithms",
+            "Life Lessons"
+        ]
+    },
+    {
         "id": "25",
         "dateISO": "2026-09-20",
         "date": "September 20, 2026",
