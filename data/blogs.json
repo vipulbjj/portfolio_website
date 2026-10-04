@@ -1,5 +1,17 @@
 [
     {
+        "id": "27",
+        "dateISO": "2026-10-04",
+        "date": "October 04, 2026",
+        "title": "The Unseen Value of a Failed Backtest",
+        "content": "This week, I found myself staring at a failed backtest. The chart was a mess of red, signaling that my latest algorithm idea was not the golden ticket I had hoped for. But, instead of frustration, I felt a strange sense of relief. A failed backtest is a clear signal. It tells you what doesn't work, stripping away the guesswork. It's easy to chase perfection and overlook the lessons failure can teach. Each dud brings you one step closer to the model that clicks.<br><br>In trading, as in life, it’s often the mistakes that fine-tune our instincts. We rarely celebrate them, but they shape our understanding in ways successes can't. So, here's to the red charts. They might not make you money, but they pay priceless dividends in learning.<br><br><i>When numbers crash and charts are red,<br>It's a lesson learned, not a tear to shed.</i>",
+        "tags": [
+            "Backtesting",
+            "Failure",
+            "Learning"
+        ]
+    },
+    {
         "id": "26",
         "dateISO": "2026-09-27",
         "date": "September 27, 2026",
