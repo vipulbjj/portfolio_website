@@ -1,5 +1,16 @@
 [
     {
+        "id": "28",
+        "dateISO": "2026-10-11",
+        "date": "October 11, 2026",
+        "title": "A Small Misstep in Model Tweaking",
+        "content": "This week, I found myself knee-deep in code, trying to tune a model for our cognition tool. It was a simple task on paper. Adjust a few parameters, rerun some tests, and check outputs. But a tiny oversight spiraled into a day's worth of debugging.<br><br>As I sat scanning lines of code, I realized the issue wasn't as technical as it seemed. It was a reminder that sometimes, in our quest for precision, we overlook the basics. The smallest assumptions can lead us astray. My mind wandered back to my trading days—how a minor tweak could send a strategy off course. Yet, it’s in these moments we learn the most. The importance of patience and revisiting the fundamentals can’t be overstated.<br><br>Building any product, especially in the cognition space, is an act of humility. It’s about acknowledging the unknowns and refining the knowns. And sometimes, a day spent untangling code is a day well spent.",
+        "tags": [
+            "Cognition",
+            "Product Development"
+        ]
+    },
+    {
         "id": "27",
         "dateISO": "2026-10-04",
         "date": "October 04, 2026",
