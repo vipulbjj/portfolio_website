@@ -1,5 +1,17 @@
 [
     {
+        "id": "29",
+        "dateISO": "2026-10-18",
+        "date": "October 18, 2026",
+        "title": "The Unexpected Lesson of an Algorithmic Error",
+        "content": "This week, I stumbled upon a bug in our algorithm during a routine backtest. It was one of those small errors that dodges detection until it unexpectedly skews results. A misplaced parenthesis, a classic mistake. It reminded me of a lesson from my trading days at Alphagrep: the devil is in the details, especially in high-frequency trading where milliseconds matter.<br><br>As I fixed the code, I thought about how our brains often overlook small details in favor of big picture thinking. We like to assume patterns hold, even when tiny cracks start to form. It's humbling to see how a minor oversight can ripple through a system, altering outcomes in unexpected ways.<br><br>In building cognition tools, this lesson feels relevant. If a small error can change an algorithm's output, think about the subtle biases that might shape human cognition. It's a reminder that precision matters, whether in code or in thought.",
+        "tags": [
+            "Algorithms",
+            "Error Handling",
+            "Cognition"
+        ]
+    },
+    {
         "id": "28",
         "dateISO": "2026-10-11",
         "date": "October 11, 2026",
