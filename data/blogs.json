@@ -1,5 +1,16 @@
 [
     {
+        "id": "30",
+        "dateISO": "2026-10-25",
+        "date": "October 25, 2026",
+        "title": "The Subtle Art of Not Overbuilding",
+        "content": "This week, I caught myself in the act of overbuilding a simple feature. My team and I were working on a cognition tool, and what started as a straightforward task quickly turned into a sprawling project. We added layers of complexity, each justified by a 'what if' scenario. It’s a common trap, especially in tech, to think more features mean more value. But sometimes, it just means more clutter.<br><br>In trading, I learned that overfitting a model can lead to disastrous results. Simpler models often generalize better. The same principle applies here. By focusing on the core function and doing it well, we can provide a cleaner, more reliable user experience. This week, we stripped the feature back to its essentials. The result was a tool that was not only more efficient but also more enjoyable to use.<br><br>Sometimes, less truly is more. It's a lesson I'm reminded of time and again, both in markets and in life.",
+        "tags": [
+            "Product Development",
+            "Simplicity"
+        ]
+    },
+    {
         "id": "29",
         "dateISO": "2026-10-18",
         "date": "October 18, 2026",
