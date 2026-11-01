@@ -1,5 +1,16 @@
 [
     {
+        "id": "31",
+        "dateISO": "2026-11-01",
+        "date": "November 01, 2026",
+        "title": "When the Code Gets Personal",
+        "content": "This week, I found myself staring at a line of code that was all wrong. Not wrong in syntax, but in purpose. I had built a small feature for our cognition tool. Initially, it seemed like a smart enhancement, a little algorithmic tweak to predict user needs. But as I watched it in action, it felt off. It was too intrusive, too presumptive. It was making decisions that weren't mine to make.<br><br>Sometimes, in our rush to innovate, we forget the human side of the equation. We build for efficiency, not empathy. It’s a fine line and I had crossed it. So, I stripped it back. I made the algorithm suggestive rather than directive. A small pivot, but it felt right. The users seemed to think so too.<br><br>In the end, it's about building tools that complement rather than dictate. It’s a lesson I'll carry forward, code by code, feature by feature.",
+        "tags": [
+            "Product Development",
+            "Human-Machine Interaction"
+        ]
+    },
+    {
         "id": "30",
         "dateISO": "2026-10-25",
         "date": "October 25, 2026",
