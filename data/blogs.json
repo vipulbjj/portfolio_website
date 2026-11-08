@@ -1,5 +1,17 @@
 [
     {
+        "id": "32",
+        "dateISO": "2026-11-08",
+        "date": "November 08, 2026",
+        "title": "The Subtle Art of Timing in Trading and Life",
+        "content": "This past week, I was reminded of the power of timing. During a late-night coding session, I stumbled upon an error in our backtest results. It was a tiny misalignment in the timestamps, but it threw the entire model off-track. Fixing it required not just the right code but also the right moment to step back and rethink our approach. In high-frequency trading, milliseconds matter. Yet, in life, timing is just as crucial but more nuanced.<br><br>We often rush decisions, fearing missed opportunities. However, like a market order executed at the wrong time, haste can lead to poor outcomes. Sometimes, patience is the silent ally we ignore. As I corrected the timestamps, I realized this applies to building products too. We must understand when to push forward and when to pause and reflect. The art is in knowing which moment is which.",
+        "tags": [
+            "Timing",
+            "Trading",
+            "Life Lessons"
+        ]
+    },
+    {
         "id": "31",
         "dateISO": "2026-11-01",
         "date": "November 01, 2026",
