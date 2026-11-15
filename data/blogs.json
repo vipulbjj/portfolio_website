@@ -1,5 +1,17 @@
 [
     {
+        "id": "33",
+        "dateISO": "2026-11-15",
+        "date": "November 15, 2026",
+        "title": "The Art of Guessing in Model Building",
+        "content": "This week, I found myself revisiting an old model I'd built for commodity trading. The goal was simple: predict price movements with reasonable accuracy. But as I dug through the layers, I realized just how much of it was based on educated guesses.<br><br>Surprisingly, these guesses were often more about intuition than raw data. Sure, algorithms are grounded in numbers, but the initial assumptions? They come from a gut feeling honed by years of market exposure. Maybe that's why I find model building as much an art as it is a science.<br><br>The iterative process of tweaking variables, testing outcomes, and adjusting based on new data is akin to sculpting. Each iteration reveals a bit more of the underlying structure. It’s a reminder that models are not perfect predictions but rather evolving reflections of our best guesses.<br><br>In the end, maybe the real skill lies in knowing when a guess is good enough, and when to try a new angle.",
+        "tags": [
+            "Model Building",
+            "Intuition",
+            "Quantitative Research"
+        ]
+    },
+    {
         "id": "32",
         "dateISO": "2026-11-08",
         "date": "November 08, 2026",
