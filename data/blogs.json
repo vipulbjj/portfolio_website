@@ -1,5 +1,17 @@
 [
     {
+        "id": "34",
+        "dateISO": "2026-11-22",
+        "date": "November 22, 2026",
+        "title": "The Quiet Power of a Good Algorithm",
+        "content": "This week, I found myself revisiting an old algorithm I had worked on during my time at Alphagrep. It was designed for commodity markets, and while not flashy, it was reliable. I laughed at how it reminded me of a simple tool, like a hammer, useful and unassuming. In the frenzy of building cognition tools now, it's easy to get lost in the allure of complex AI systems. But sometimes, the simplest algorithms have the most profound impact.<br><br>In product development, much like in trading, there's a tendency to overcomplicate. We chase features, thinking more is always better. Yet, the algorithms that often stand the test of time are those that do one thing well. It's a lesson in humility—complexity doesn't always equate to value. It’s a reminder that sometimes, the quiet, unassuming tools can be the most powerful.<br><br><i>Seedha sa upaay hai, jab saaf manzil ho saamne,<br>Shor mein jo kho jaaye, vo kya jeet hai yeh samjhe.</i>",
+        "tags": [
+            "Algorithms",
+            "Product Development",
+            "Simplicity"
+        ]
+    },
+    {
         "id": "33",
         "dateISO": "2026-11-15",
         "date": "November 15, 2026",
