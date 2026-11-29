@@ -1,5 +1,17 @@
 [
     {
+        "id": "35",
+        "dateISO": "2026-11-29",
+        "date": "November 29, 2026",
+        "title": "The Unexpected Lesson from a Glitch",
+        "content": "This week, I encountered a peculiar bug while testing an update for a cognition tool we're building. The tool, meant to streamline user input, suddenly started producing unexpected outputs. It wasn't just a minor hiccup; it was a full-blown anomaly.<br><br>After hours of debugging and tracing through lines of code, the root cause was a simple oversight—a forgotten edge case in the algorithm. This glitch reminded me that even small assumptions can lead to significant deviations. It was a moment of humility, a reminder that in both coding and life, surprises often come from places we least expect.<br><br>In trading, I'd often see how a minor model tweak could spiral into a big market impact. It’s a lesson that resonates beyond software: be it a trade, a design, or a daily interaction, assumptions deserve scrutiny.",
+        "tags": [
+            "Coding",
+            "Debugging",
+            "Assumptions"
+        ]
+    },
+    {
         "id": "34",
         "dateISO": "2026-11-22",
         "date": "November 22, 2026",
