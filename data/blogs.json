@@ -1,5 +1,17 @@
 [
     {
+        "id": "37",
+        "dateISO": "2026-12-13",
+        "date": "December 13, 2026",
+        "title": "An Unexpected Lesson from a Stubborn Bug",
+        "content": "This week, I encountered a bug so stubborn it felt as if it had a mind of its own. It wasn't the first time, but this one had a particular knack for evading my usual debugging methods. I had recently shipped an update to our cognition tool, and everything seemed fine at first. But then, out of nowhere, a glitch appeared. Users reported strange behavior — not consistently, but just enough to be annoying.<br><br>I spent hours tracing logs and running tests. As the sun set, it hit me: I had overlooked a small assumption. It was a detail I usually skim over. But in this case, it was the key. Fixing it was straightforward once I recognized the oversight. The lesson was clear: sometimes, it's the small things that trip us up. Careful attention to detail is not just a box to tick; it's essential.<br><br><i>When bugs arise, don't rush or guess,<br>It's small details that often cause the stress.</i>",
+        "tags": [
+            "Software Development",
+            "Debugging",
+            "Product Management"
+        ]
+    },
+    {
         "id": "36",
         "dateISO": "2026-12-06",
         "date": "December 06, 2026",
