@@ -1,5 +1,16 @@
 [
     {
+        "id": "38",
+        "dateISO": "2026-12-20",
+        "date": "December 20, 2026",
+        "title": "When a Backtest Teaches Humility",
+        "content": "This week, I found myself revisiting an old backtest from my Alphagrep days. It was a strategy that seemed foolproof on paper, yet failed spectacularly in live markets. The culprit? A small error in the code that went unnoticed, skewing the results. It reminded me how easy it is to get lost in the allure of complex models and forget the simple sanity checks.<br><br>Building cognition tools now, I see similar pitfalls. While automation and AI promise efficiency, they also demand precision and clarity. An oversight, however minor, can set us back weeks. While models grow in complexity, our understanding must remain rooted in simplicity and humility.<br><br>Often, it's the small mistakes that teach us the biggest lessons. They remind us that in both markets and life, true progress lies not in perfection, but in learning from our missteps.",
+        "tags": [
+            "Quantitative Finance",
+            "Learning from Mistakes"
+        ]
+    },
+    {
         "id": "37",
         "dateISO": "2026-12-13",
         "date": "December 13, 2026",
